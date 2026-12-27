@@ -73,7 +73,10 @@
                         app:boxCornerRadiusTopEnd="12dp"
                         app:boxCornerRadiusTopStart="12dp"
                         app:boxStrokeColor="#059669"
-                        app:hintTextColor="#065F46">
+                        app:expandedHintEnabled="false"
+                        app:hintTextColor="#065F46"
+                        app:placeholderText="مثلاً: مطالعه فصل سوم"
+                        app:placeholderTextColor="#94A3B8">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etTitle"
@@ -97,7 +100,10 @@
                         app:boxCornerRadiusTopEnd="12dp"
                         app:boxCornerRadiusTopStart="12dp"
                         app:boxStrokeColor="#059669"
-                        app:hintTextColor="#065F46">
+                        app:expandedHintEnabled="false"
+                        app:hintTextColor="#065F46"
+                        app:placeholderText="جزئیات یا یادداشت‌های مربوط به این فعالیت..."
+                        app:placeholderTextColor="#94A3B8">
 
                         <com.google.android.material.textfield.TextInputEditText
                             android:id="@+id/etDescription"
